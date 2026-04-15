@@ -1,0 +1,26 @@
+{
+  "test_type": "flow_validation",
+  "case_name": "复杂合并场景-高额报销多节点合并",
+  "workflow_type": "expense",
+  "applicant": "user001",
+  "data": {
+    "amount": 15000,
+    "category": "设备采购"
+  },
+  "expected_flow": [
+    {
+      "node": "直属领导审批+部门总监审批",
+      "approver": "李四",
+      "merged": true
+    },
+    {
+      "node": "财务审批",
+      "approver": "王五"
+    },
+    {
+      "node": "CFO审批",
+      "approver": "冯十二"
+    }
+  ],
+  "expected_merge_count": 1
+}

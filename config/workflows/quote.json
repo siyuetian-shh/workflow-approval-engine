@@ -1,0 +1,51 @@
+{
+  "workflow_id": "quote",
+  "name": "报价审批",
+  "nodes": [
+    {
+      "id": "node1",
+      "name": "直属领导审批",
+      "approver_type": "direct_manager",
+      "required": true
+    },
+    {
+      "id": "node2",
+      "name": "部门总监审批",
+      "approver_type": "department_director",
+      "required": true
+    },
+    {
+      "id": "node3",
+      "name": "财务总监审批",
+      "approver_type": "role",
+      "approver_role": "finance_director",
+      "condition": {
+        "field": "profit_margin",
+        "operator": "<",
+        "value": 0
+      }
+    },
+    {
+      "id": "node4",
+      "name": "CFO审批",
+      "approver_type": "role",
+      "approver_role": "cfo",
+      "condition": {
+        "field": "profit_margin",
+        "operator": "<",
+        "value": -0.1
+      }
+    },
+    {
+      "id": "node5",
+      "name": "CEO审批",
+      "approver_type": "role",
+      "approver_role": "ceo",
+      "condition": {
+        "field": "profit_margin",
+        "operator": "<=",
+        "value": -0.2
+      }
+    }
+  ]
+}

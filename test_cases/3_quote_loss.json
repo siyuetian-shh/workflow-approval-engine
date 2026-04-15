@@ -1,0 +1,31 @@
+{
+  "test_type": "flow_validation",
+  "case_name": "报价审批-亏损检测提升审批级别",
+  "workflow_type": "quote",
+  "applicant": "user001",
+  "data": {
+    "amount": 100000,
+    "cost": 120000,
+    "profit_margin": -0.2
+  },
+  "expected_flow": [
+    {
+      "node": "直属领导审批+部门总监审批",
+      "approver": "李四",
+      "merged": true
+    },
+    {
+      "node": "财务总监审批",
+      "approver": "赵六"
+    },
+    {
+      "node": "CFO审批",
+      "approver": "冯十二"
+    },
+    {
+      "node": "CEO审批",
+      "approver": "陈十三"
+    }
+  ],
+  "expected_merge_count": 1
+}

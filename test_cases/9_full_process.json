@@ -1,0 +1,26 @@
+{
+  "test_type": "full_simulation",
+  "case_name": "完整审批流程模拟-报销审批",
+  "workflow_type": "expense",
+  "applicant": "user001",
+  "data": {
+    "amount": 6000,
+    "category": "差旅费"
+  },
+  "approval_actions": [
+    {
+      "step": 1,
+      "approver": "user002",
+      "action": "approve",
+      "comment": "同意报销"
+    },
+    {
+      "step": 2,
+      "approver": "user003",
+      "action": "approve",
+      "comment": "财务审核通过"
+    }
+  ],
+  "expected_final_status": "approved",
+  "expected_total_steps": 2
+}

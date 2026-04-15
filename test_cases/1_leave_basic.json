@@ -1,0 +1,16 @@
+{
+  "test_type": "flow_validation",
+  "case_name": "基础请假审批-3天以内仅需直属领导",
+  "workflow_type": "leave",
+  "applicant": "user001",
+  "data": {
+    "days": 2,
+    "reason": "个人事务"
+  },
+  "expected_flow": [
+    {
+      "node": "直属领导审批",
+      "approver": "李四"
+    }
+  ]
+}

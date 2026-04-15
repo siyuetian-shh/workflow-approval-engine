@@ -1,0 +1,44 @@
+{
+  "workflow_id": "purchase",
+  "name": "采购审批",
+  "nodes": [
+    {
+      "id": "node1",
+      "name": "直属领导审批",
+      "approver_type": "direct_manager",
+      "required": true
+    },
+    {
+      "id": "node2",
+      "name": "部门总监审批",
+      "approver_type": "department_director",
+      "condition": {
+        "field": "amount",
+        "operator": ">",
+        "value": 3000
+      }
+    },
+    {
+      "id": "node3",
+      "name": "财务审批",
+      "approver_type": "role",
+      "approver_role": "finance_director",
+      "condition": {
+        "field": "amount",
+        "operator": ">",
+        "value": 5000
+      }
+    },
+    {
+      "id": "node4",
+      "name": "CFO审批",
+      "approver_type": "role",
+      "approver_role": "cfo",
+      "condition": {
+        "field": "amount",
+        "operator": ">",
+        "value": 20000
+      }
+    }
+  ]
+}

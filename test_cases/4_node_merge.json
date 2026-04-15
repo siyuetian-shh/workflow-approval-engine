@@ -1,0 +1,22 @@
+{
+  "test_type": "flow_validation",
+  "case_name": "节点合并-相同审批人自动合并",
+  "workflow_type": "expense",
+  "applicant": "user001",
+  "data": {
+    "amount": 6000,
+    "category": "办公用品"
+  },
+  "expected_flow": [
+    {
+      "node": "直属领导审批+部门总监审批",
+      "approver": "李四",
+      "merged": true
+    },
+    {
+      "node": "财务审批",
+      "approver": "王五"
+    }
+  ],
+  "expected_merge_count": 1
+}

@@ -1,0 +1,28 @@
+{
+  "test_type": "flow_validation",
+  "case_name": "多产品并行审批+跨分支合并",
+  "workflow_type": "multi_product",
+  "applicant": "user001",
+  "data": {
+    "products": [
+      {
+        "name": "笔记本电脑",
+        "category": "IT",
+        "amount": 8000
+      },
+      {
+        "name": "办公桌椅",
+        "category": "Office",
+        "amount": 3000
+      },
+      {
+        "name": "宣传物料",
+        "category": "Marketing",
+        "amount": 5000
+      }
+    ],
+    "total_amount": 16000
+  },
+  "expected_parallel_branches": 3,
+  "expected_merge_count": 1
+}

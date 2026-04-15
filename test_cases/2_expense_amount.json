@@ -1,0 +1,22 @@
+{
+  "test_type": "flow_validation",
+  "case_name": "报销审批-金额分级路由",
+  "workflow_type": "expense",
+  "applicant": "user001",
+  "data": {
+    "amount": 8000,
+    "category": "差旅费"
+  },
+  "expected_flow": [
+    {
+      "node": "直属领导审批+部门总监审批",
+      "approver": "李四",
+      "merged": true
+    },
+    {
+      "node": "财务审批",
+      "approver": "王五"
+    }
+  ],
+  "expected_merge_count": 1
+}

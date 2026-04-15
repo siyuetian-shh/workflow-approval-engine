@@ -1,0 +1,99 @@
+{
+  "users": {
+    "user001": {
+      "name": "张三",
+      "department": "IT",
+      "role": "manager",
+      "manager": "user002"
+    },
+    "user002": {
+      "name": "李四",
+      "department": "IT",
+      "role": "director",
+      "manager": "user010"
+    },
+    "user003": {
+      "name": "王五",
+      "department": "Finance",
+      "role": "manager",
+      "manager": "user004"
+    },
+    "user004": {
+      "name": "赵六",
+      "department": "Finance",
+      "role": "director",
+      "manager": "user010"
+    },
+    "user005": {
+      "name": "钱七",
+      "department": "Admin",
+      "role": "manager",
+      "manager": "user006"
+    },
+    "user006": {
+      "name": "孙八",
+      "department": "Admin",
+      "role": "director",
+      "manager": "user010"
+    },
+    "user007": {
+      "name": "周九",
+      "department": "Marketing",
+      "role": "manager",
+      "manager": "user008"
+    },
+    "user008": {
+      "name": "吴十",
+      "department": "Marketing",
+      "role": "director",
+      "manager": "user010"
+    },
+    "user009": {
+      "name": "郑十一",
+      "department": "HR",
+      "role": "manager",
+      "manager": "user010"
+    },
+    "user010": {
+      "name": "冯十二",
+      "department": "Executive",
+      "role": "cfo",
+      "manager": "user011"
+    },
+    "user011": {
+      "name": "陈十三",
+      "department": "Executive",
+      "role": "ceo",
+      "manager": null
+    }
+  },
+  "departments": {
+    "IT": {
+      "manager": "user001",
+      "director": "user002"
+    },
+    "Finance": {
+      "manager": "user003",
+      "director": "user004"
+    },
+    "Admin": {
+      "manager": "user005",
+      "director": "user002"
+    },
+    "Marketing": {
+      "manager": "user007",
+      "director": "user008"
+    },
+    "HR": {
+      "manager": "user009",
+      "director": "user010"
+    }
+  },
+  "roles": {
+    "finance_manager": "user003",
+    "finance_director": "user004",
+    "cfo": "user010",
+    "ceo": "user011",
+    "hr_manager": "user009"
+  }
+}

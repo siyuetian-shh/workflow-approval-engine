@@ -1,0 +1,26 @@
+{
+  "test_type": "flow_validation",
+  "case_name": "长期请假-超过7天需要HR和CFO",
+  "workflow_type": "leave",
+  "applicant": "user001",
+  "data": {
+    "days": 10,
+    "reason": "休假"
+  },
+  "expected_flow": [
+    {
+      "node": "直属领导审批+部门总监审批",
+      "approver": "李四",
+      "merged": true
+    },
+    {
+      "node": "HR审批",
+      "approver": "郑十一"
+    },
+    {
+      "node": "CFO审批",
+      "approver": "冯十二"
+    }
+  ],
+  "expected_merge_count": 1
+}

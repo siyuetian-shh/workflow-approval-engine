@@ -1,0 +1,56 @@
+{
+  "workflow_id": "multi_product",
+  "name": "多产品采购审批",
+  "parallel_by": "product_category",
+  "product_routes": {
+    "IT": {
+      "nodes": [
+        {
+          "name": "IT主管审批",
+          "approver_type": "department_manager",
+          "department": "IT"
+        },
+        {
+          "name": "IT总监审批",
+          "approver_type": "department_director",
+          "department": "IT"
+        }
+      ]
+    },
+    "Office": {
+      "nodes": [
+        {
+          "name": "行政主管审批",
+          "approver_type": "department_manager",
+          "department": "Admin"
+        },
+        {
+          "name": "行政总监审批",
+          "approver_type": "department_director",
+          "department": "Admin"
+        }
+      ]
+    },
+    "Marketing": {
+      "nodes": [
+        {
+          "name": "市场主管审批",
+          "approver_type": "department_manager",
+          "department": "Marketing"
+        },
+        {
+          "name": "市场总监审批",
+          "approver_type": "department_director",
+          "department": "Marketing"
+        }
+      ]
+    }
+  },
+  "final_nodes": [
+    {
+      "name": "财务总监审批",
+      "approver_type": "role",
+      "approver_role": "finance_director"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "test_type": "flow_validation",
+  "case_name": "跨部门协同-多产品IT和行政",
+  "workflow_type": "multi_product",
+  "applicant": "user001",
+  "data": {
+    "products": [
+      {
+        "name": "服务器",
+        "category": "IT",
+        "amount": 50000
+      },
+      {
+        "name": "会议室设备",
+        "category": "Office",
+        "amount": 20000
+      }
+    ],
+    "total_amount": 70000
+  },
+  "expected_parallel_branches": 2,
+  "expected_merge_count": 1
+}
